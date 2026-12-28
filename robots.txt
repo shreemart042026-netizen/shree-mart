@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shree-mart-ayodhya.vercel.app/sitemap.xml
